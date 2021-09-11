@@ -1,8 +1,7 @@
 NAME : Anilkumar reddy Nandikonda
 Email ID: anggp@umsystem.edu
 
-VIDEO SUBMISSION : https://github.com/AnilkumarreddyNandikonda/Mobile-ICP2/blob/main/Documentation/zoom_1.mp4
-Welcome to the Mobile-ICP2 wiki!
+VIDEO SUBMISSION : https://www.youtube.com/watch?v=QLLyYyFzi8k&t=13s
 
 In Class Programming (ICP): HTML Task
 1. Create an HTML document named "index.html".
